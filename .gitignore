@@ -1,0 +1,19 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# Python / Simulation artifacts
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Arduino / Build outputs
+*.hex
+*.elf
+*.bin
+build/
