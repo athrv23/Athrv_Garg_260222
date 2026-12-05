@@ -1,0 +1,25 @@
+# RoboDive (Y26)
+
+RoboDive is an initiative to introduce foundational robotics concepts and hands-on activities. It is a **2-month program**:
+- **Month 1 (Online):** Learn the core basics of robotics.
+- **Month 2 (Offline):** Implement that knowledge through practical/hands-on work.
+
+## Folder Structure
+
+```text
+Robodrive-Y-26/
+├── README.md
+├── .gitignore
+└── week1/
+    ├── resources/
+    ├── task/
+    └── submissions/
+'''
+
+## Where and How to Add and Update Your Work
+
+1. Go to `week1/submissions/` for the active week.
+2. Create a folder named with your roll number (for example, `week1/submissions/260xxx/`).
+3. Place your files inside `week1/submissions/<your_roll_number>/` and update your work there by pushing commits to your branch or opening/updating a Pull Request to `main` (or uploading directly into `week1/submissions/<your_roll_number>/` on GitHub if you are not using Git CLI).
+4. **Do not upload your submissions anywhere else** in this repository or outside this designated submissions folder.
+EOF
