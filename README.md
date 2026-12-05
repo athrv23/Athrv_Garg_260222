@@ -22,3 +22,7 @@ Robodrive-Y-26/
 2. Create a folder named with your 'name' and 'roll number' (for example, `week1/submissions/Nishant_Dawale_250312/`).
 3. Place your files inside `week1/submissions/<your_name_roll_number>/` and update your work there by pushing commits to your branch or opening/updating a Pull Request to `main` (or uploading directly into `week1/submissions/<your_name_roll_number>/` on GitHub).
 4. **Do not upload your submissions anywhere else** in this repository or outside this designated submissions folder.
+
+## Git & GitHub Beginner Videos
+- [A brief introduction to Git for beginners | GitHub](https://youtu.be/r8jQ9hVA2qs?si=n2FwuqpAz4Dg5T3a)
+- [How to upload files and folders to GitHub: GitHub for Beginners](https://youtu.be/tlu5e0TxSzo?si=lwRWHm4tRaK6RSLu)
