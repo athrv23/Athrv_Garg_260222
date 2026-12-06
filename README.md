@@ -13,14 +13,14 @@ Robodrive-Y-26/
 └── week1/
     ├── resources/
     ├── task/
-    └── submissions/
+        └── submissions/
 ```
 
 ## Where and How to Add and Update Your Work
 
-1. Go to `week1/submissions/` for the active week.
-2. Create a folder named with your 'name' and 'roll number' (for example, `week1/submissions/Nishant_Dawale_250312/`).
-3. Place your files inside `week1/submissions/<your_name_roll_number>/` and update your work there by pushing commits to your branch or opening/updating a Pull Request to `main` (or uploading directly into `week1/submissions/<your_name_roll_number>/` on GitHub).
+1. Go to `week1/task/submissions/` for the active week.
+2. Create a folder named with your 'name' and 'roll number' (for example, `week1/task/submissions/Nishant_Dawale_250312/`).
+3. Place your files inside `week1/task/submissions/<your_name_roll_number>/` and update your work there by pushing commits to your branch or opening/updating a Pull Request to `main` (or uploading directly into `week1/task/submissions/<your_name_roll_number>/` on GitHub).
 4. **Do not upload your submissions anywhere else** in this repository or outside this designated submissions folder.
 
 ## Git & GitHub Beginner Videos
